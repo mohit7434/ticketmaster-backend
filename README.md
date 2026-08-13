@@ -15,10 +15,10 @@ A high-throughput, thread-safe transaction engine engineered in Java 17 and Spri
 
 * **Language:** Java (JDK 17)
 * **Framework:** Spring Boot 3.x
-* **Data Access & ORM:** Spring Data JPA / Hibernate[cite: 3]
-* **Database:** H2 Relational Database (Configured for transactional tracking)[cite: 3]
-* **Build Tool:** Maven[cite: 3]
-* **Concurrency Core:** Java Concurrency API (`ExecutorService`, `CountDownLatch`)[cite: 3]
+* **Data Access & ORM:** Spring Data JPA / Hibernate
+* **Database:** H2 Relational Database (Configured for transactional tracking)
+* **Build Tool:** Maven
+* **Concurrency Core:** Java Concurrency API (`ExecutorService`, `CountDownLatch`)
 
 ---
 ## 📊 Performance & Stress-Testing Results
